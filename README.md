@@ -79,13 +79,13 @@ If you want to update components using the Shadcn CLI (e.g., `npx shadcn@latest 
 Clone the project
 
 ```bash
-  git clone https://github.com/satnaing/shadcn-admin.git
+  git clone https://github.com/successor-o/react-admin-dashboard.git
 ```
 
 Go to the project directory
 
 ```bash
-  cd shadcn-admin
+  cd react-admin-dashboard
 ```
 
 Install dependencies
@@ -102,9 +102,9 @@ Start the server
 
 ## Sponsoring this project ❤️
 
-If you find this project helpful or use this in your own work, consider [sponsoring me](https://github.com/sponsors/satnaing) to support development and maintenance. You can [buy me a coffee](https://buymeacoffee.com/satnaing) as well. Don’t worry, every penny helps. Thank you! 🙏
+If you find this project helpful or use this in your own work, consider [sponsoring me](https://github.com/sponsors/successor-o) to support development and maintenance. You can [buy me a coffee](https://buymeacoffee.com/successor-o) as well. Don’t worry, every penny helps. Thank you! 🙏
 
-For questions or sponsorship inquiries, feel free to reach out at [satnaingdev@gmail.com](mailto:satnaingdev@gmail.com).
+For questions or sponsorship inquiries, feel free to reach out at [successoronyemaechi@gmail.com](mailto:successoronyemaechi@gmail.com).
 
 ### Current Sponsor
 
@@ -112,7 +112,7 @@ For questions or sponsorship inquiries, feel free to reach out at [satnaingdev@g
 
 ## Author
 
-Crafted with 🤍 by [@satnaing](https://github.com/satnaing)
+Crafted with 🤍 by [@successor-o](https://github.com/successor-o)
 
 ## License
 
